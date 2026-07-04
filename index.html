@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranali Wandhekar | Full Stack IoT & Java Developer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Pranali Wandhekar, Full Stack Developer Intern & IoT Engineer. Exploring B.E. IT at Pillai College of Engineering, with expertise in Java, React Native, TypeScript, and Python.">
+  <meta name="keywords" content="Pranali Wandhekar, Portfolio, Full Stack Developer, IoT Engineer, Java Developer, Pillai College of Engineering, Utopia Tech, React Native, Rust, Python">
+  <meta name="author" content="Pranali Wandhekar">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pranali Wandhekar | Full Stack IoT & Java Developer">
+  <meta property="og:description" content="Portfolio of Pranali Wandhekar. Intern at Utopia Tech, specialising in IoT integration, desktop applications, and Java Full Stack.">
+  <meta property="og:image" content="assets/hero-bg.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Scroll Indicator -->
+  <div class="scroll-progress-bar" id="scrollIndicator"></div>
+
+  <!-- Background Animated Objects -->
+  <div class="bg-blur bg-blur-1"></div>
+  <div class="bg-blur bg-blur-2"></div>
+
+  <!-- Header / Navigation -->
+  <header class="glass-header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-symbol">&lt;</span>Pranali<span class="logo-accent">.W</span><span class="logo-symbol">/&gt;</span>
+      </a>
+      
+      <!-- Desktop Menu -->
+      <nav class="desktop-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Theme Switch & Mobile Toggle Container -->
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark/Light Mode">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+
+        <button id="mobileMenuToggle" class="icon-btn mobile-toggle" aria-label="Open Navigation Menu">
+          <i data-lucide="menu" class="menu-icon"></i>
+          <i data-lucide="x" class="close-icon hidden"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-nav">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#publications" class="mobile-link">Publications</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Section 1: Hero / Home -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>Available for Full Stack & IoT Roles</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Pranali Wandhekar</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I am a <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Full Stack Developer Intern at Utopia Tech, building cross-platform IoT solutions, high-performance desktop interfaces, and robust server infrastructures. Dedicated to architectural efficiency and intuitive UI design.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/pranaliwandhekar" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/pranaliw12" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pranaliwandhekar002@gmail.com" target="_blank" rel="noopener" class="social-icon" aria-label="Send Email">
+              <i data-lucide="mail"></i>
+            </a>
+            <a href="tel:+919004088480" class="social-icon" aria-label="Call Me">
+              <i data-lucide="phone"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="assets/hero-bg.svg" alt="Abstract Circuits Representation" class="hero-svg-img">
+            <!-- Decorative Elements -->
+            <div class="floating-card c1">
+              <i data-lucide="cpu" class="icon-cyan"></i>
+              <div>
+                <h4>IoT Solutions</h4>
+                <p>Python & Socket.io</p>
+              </div>
+            </div>
+            <div class="floating-card c2">
+              <i data-lucide="code-2" class="icon-purple"></i>
+              <div>
+                <h4>Java & React Native</h4>
+                <p>Full Stack Dev</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About Me -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Background &amp; Motivation</h2>
+          <div class="section-underline"></div>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Undergraduate student in Information Technology</h3>
+            <p>
+              I am pursuing my <strong>B.E. in Information Technology</strong> at <strong>Pillai College of Engineering</strong>, Panvel. Backed by a strong academic foundation (Cumulative GPA: <strong>8.5/10</strong>) and extensive practical internship experiences, I specialize in engineering systems that blend hardware connectivity with clean web interfaces.
+            </p>
+            <p>
+              My goal is to optimize architectural efficiency across cross-platform environments. Whether writing Rust native modules for React Native biometric operations, designing interactive dashboards in CustomTkinter/Angular, or developing secure web layers in Java, I love building end-to-end applications that solve real problems.
+            </p>
+            
+            <div class="stats-row">
+              <div class="stat-box">
+                <span class="stat-number">8.5</span>
+                <span class="stat-label">B.E. CGPA</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">4+</span>
+                <span class="stat-label">Internships Done</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">7+</span>
+                <span class="stat-label">Key Projects</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">1</span>
+                <span class="stat-label">IEEE Publication</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="education-card glass-card">
+            <h3 class="card-heading"><i data-lucide="graduation-cap"></i> Education</h3>
+            <div class="edu-timeline">
+              <div class="edu-item">
+                <div class="edu-header">
+                  <h4>Pillai College of Engineering</h4>
+                  <span class="edu-date">Nov 2022 - Jul 2026</span>
+                </div>
+                <p class="edu-sub">B.E. Information Technology</p>
+                <div class="edu-details">
+                  <span><strong>GPA:</strong> 8.5/10</span>
+                  <span><strong>Focus:</strong> Data Analysis, Software Engineering, Operating Systems, AI/ML (intro)</span>
+                </div>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-header">
+                  <h4>Mahatma School of Academics &amp; Sports</h4>
+                  <span class="edu-date">Jul 2020 - Jul 2022</span>
+                </div>
+                <p class="edu-sub">Junior College (HSC)</p>
+                <div class="edu-details">
+                  <span><strong>MHT-CET:</strong> 88 Percentile</span>
+                  <span><strong>JEE Mains:</strong> 75 Percentile</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Skills -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">My Technical Toolbox</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: Languages -->
+          <div class="skills-card glass-card">
+            <div class="skills-icon-title">
+              <i data-lucide="terminal" class="icon-cyan"></i>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skills-list">
+              <li><span>Java</span><span class="level">Advanced</span></li>
+              <li><span>JavaScript</span><span class="level">Advanced</span></li>
+              <li><span>TypeScript</span><span class="level">Intermediate</span></li>
+              <li><span>Python</span><span class="level">Intermediate</span></li>
+              <!-- <li><span>Rust</span><span class="level">Basics</span></li> -->
+              <li><span>PHP</span><span class="level">Intermediate</span></li>
+              <li><span>SQL</span><span class="level">Advanced</span></li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Web & Mobile Frontend -->
+          <div class="skills-card glass-card">
+            <div class="skills-icon-title">
+              <i data-lucide="layout" class="icon-purple"></i>
+              <h3>Web &amp; Mobile Frontend</h3>
+            </div>
+            <ul class="skills-list">
+              <li><span>React Native &amp; Expo</span><span class="level">Intermediate</span></li>
+              <li><span>Angular</span><span class="level">Intermediate</span></li>
+              <li><span>HTML5 &amp; CSS3</span><span class="level">Advanced</span></li>
+              <li><span>Bootstrap</span><span class="level">Advanced</span></li>
+              <li><span>Responsive Web Design</span><span class="level">Advanced</span></li>
+              <li><span>JavaScript</span><span class="level">Advanced</span></li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Backend & Databases -->
+          <div class="skills-card glass-card">
+            <div class="skills-icon-title">
+              <i data-lucide="database" class="icon-cyan"></i>
+              <h3>Backend &amp; Infrastructure</h3>
+            </div>
+            <ul class="skills-list">
+              <li><span>Node.js / Express</span><span class="level">Intermediate</span></li>
+              <li><span>Flask (Python)</span><span class="level">Intermediate</span></li>
+              <li><span>MongoDB</span><span class="level">Intermediate</span></li>
+              <li><span>SQLite / MySQL</span><span class="level">Advanced</span></li>
+              <li><span>Socket.io &amp; WebSockets</span><span class="level">Intermediate</span></li>
+              <li><span>REST APIs</span><span class="level">Advanced</span></li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Tools & Desktop Frameworks -->
+          <div class="skills-card glass-card">
+            <div class="skills-icon-title">
+              <i data-lucide="settings" class="icon-purple"></i>
+              <h3>Tools, Desktop &amp; Hardware</h3>
+            </div>
+            <ul class="skills-list">
+              <li><span>Tkinter &amp; CustomTkinter (CTK)</span><span class="level">Advanced</span></li>
+              <li><span>Docker &amp; Containers</span><span class="level">Intermediate</span></li>
+              <!-- <li><span>BLE (Bluetooth Low Energy)</span><span class="level">Basics</span></li> -->
+              <!-- <li><span>Geofencing &amp; GPS APIs</span><span class="level">Intermediate</span></li> -->
+              <li><span>Git &amp; Version Control</span><span class="level">Advanced</span></li>
+              <li><span>Strapi CMS</span><span class="level">Intermediate</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Experience -->
+    <section id="experience" class="experience-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career History</span>
+          <h2 class="section-title">Work &amp; Internships</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Job 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Mar 2026 - Jun 2026</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <h3>Full Stack Developer Intern</h3>
+                <span class="company">Utopia Tech, Rabale (On-site)</span>
+              </div>
+              <p class="timeline-intro">Engineered diverse IoT integrations and multi-platform applications using modern tech frameworks.</p>
+              <ul class="timeline-details">
+                <li>Designed dynamic cross-platform IoT solutions using <strong>React Native, TypeScript, Angular</strong>, and <strong>Python</strong>.</li>
+                <li>Constructed modern desktop interfaces with <strong>CustomTkinter (CTK)</strong>, incorporating sophisticated tab navigation, progress bars, and live TCP socket feeds.</li>
+                <li>Developed high-speed server processes using <strong>Node.js</strong> and <strong>MongoDB</strong>, integrating native modules written in <strong>Rust</strong> for local biometric face verification.</li>
+                <li>Coordinated with hardware teams to secure and establish device sync using encrypted <strong></strong> and location-based <strong>Geofencing</strong>.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>React Native</span>
+                <span>TypeScript</span>
+                <!-- <span>Rust</span> -->
+                <span>CustomTkinter</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+                <!-- <span>BLE</span> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Dec 2025 - Mar 2026</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <h3>Java FullStack Developer Trainee</h3>
+                <span class="company">QSpiders, Vashi</span>
+              </div>
+              <p class="timeline-intro">Participated in comprehensive Java training focused on architecture, scalability, and web services.</p>
+              <ul class="timeline-details">
+                <li>Acquired deep knowledge in <strong>Core Java</strong> (OOPs, Collections, Multithreading, Exception Handling).</li>
+                <li>Explored <strong>Advanced Java</strong> mechanisms including JDBC, Servlets, JSP, and Hibernate frameworks.</li>
+                <li>Built structured database backends and connected them to responsive frontend applications.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Core Java</span>
+                <span>Advanced Java</span>
+                <span>SQL</span>
+                <!-- <span>JDBC</span> -->
+                <!-- <span>Hibernate</span> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Dec 2024 - Dec 2024</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <h3>Web Development Intern</h3>
+                <span class="company">Suvidha Foundation (Remote)</span>
+              </div>
+              <p class="timeline-intro">Collaborated with a non-profit team on web outreach layouts and social projects.</p>
+              <ul class="timeline-details">
+                <li>Assisted in the design and development of responsive layouts using clean HTML and CSS rules.</li>
+                <li>Developed dynamic components that improved user engagement and interface readability.</li>
+                <li>Optimized structural layout rendering according to the brand's visual identity.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 4 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Mar 2024 - Mar 2024</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <h3>Web Development Intern</h3>
+                <span class="company">Prodigy InfoTech (Remote)</span>
+              </div>
+              <p class="timeline-intro">Focused on frontend optimization, code audits, and browser-loading adjustments.</p>
+              <ul class="timeline-details">
+                <li>Coded semantic, responsive layouts with custom HTML, CSS, and modern JavaScript structures.</li>
+                <li>Assisted cross-functional team in identifying DOM performance bottlenecks.</li>
+                <li>Improved website overall loading times and assets delivery by <strong>25%</strong>.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Performance Optimization</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Projects -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Recent Projects</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="iot">IoT &amp; Hardware</button>
+          <button class="filter-btn" data-filter="web">Web Apps</button>
+          <button class="filter-btn" data-filter="desktop">Desktop &amp; Security</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: EazyAccess -->
+          <div class="project-card glass-card" data-category="iot">
+            <div class="project-card-image">
+              <div class="project-accent-bg fill-iot"></div>
+              <i data-lucide="cpu" class="project-icon"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">IoT / Mobile</span>
+              <h3>EazyAccess IoT Application</h3>
+              <p>Multi-platform React Native app with location geofencing, secure BLE access, biometric verification via Rust native module, and WebSocket admin panel.</p>
+              <div class="project-tech">
+                <span>React Native</span>
+                <span>Expo</span>
+                <span>Rust</span>
+                <span>BLE</span>
+                <span>Socket.io</span>
+              </div>
+              <div class="project-links">
+                <span class="badge-tag">Utopia Tech Intern</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Smart Voting System -->
+          <div class="project-card glass-card" data-category="web">
+            <div class="project-card-image">
+              <div class="project-accent-bg fill-web"></div>
+              <i data-lucide="fingerprint" class="project-icon"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Web Security</span>
+              <h3>Smart Voting System</h3>
+              <p>Flask-based voting application implementing facial recognition authentication, SQLite database storage, and a Docker container for reproducible setup.</p>
+              <div class="project-tech">
+                <span>Flask</span>
+                <span>Python</span>
+                <span>SQLite</span>
+                <span>Docker</span>
+                <span>Face Recog</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/pranaliw12/Smart-voting-system" target="_blank" rel="noopener" class="project-link">
+                  <i data-lucide="github"></i> Code Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: ESS-Utility -->
+          <div class="project-card glass-card" data-category="desktop">
+            <div class="project-card-image">
+              <div class="project-accent-bg fill-desktop"></div>
+              <i data-lucide="monitor" class="project-icon"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Desktop App</span>
+              <h3>ESS-Utility Interface Migration</h3>
+              <p>Migrated a Python desktop interface from Tkinter to CustomTkinter (CTK). Developed tab navigation, progress widgets, and live TCP socket integrations.</p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>CustomTkinter</span>
+                <span>TCP Sockets</span>
+                <span>Async UI</span>
+              </div>
+              <div class="project-links">
+                <span class="badge-tag">Utopia Tech Intern</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Dynamic Key Cryptology -->
+          <div class="project-card glass-card" data-category="desktop">
+            <div class="project-card-image">
+              <div class="project-accent-bg fill-desktop"></div>
+              <i data-lucide="key" class="project-icon"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Cryptography</span>
+              <h3>Dynamic Key-Based Cryptology</h3>
+              <p>Secured file and data encryption by implementing hybrid AES and RSA architectures integrated with a real-time key rotation scheduler program.</p>
+              <div class="project-tech">
+                <span>Java</span>
+                <span>AES</span>
+                <span>RSA</span>
+                <span>Security Analysis</span>
+              </div>
+              <div class="project-links">
+                <!-- <a href="https://ieeexplore.ieee.org/document/11484554" target="_blank" rel="noopener">
+                  <i data-lucide="external-link"></i> IEEE Published
+                </a> -->
+                <a href="https://ieeexplore.ieee.org/document/11484554" target="_blank" rel="noopener" class="project-link">
+                  <i data-lucide="external-link"></i> IEEE Published
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Villa Booking -->
+          <div class="project-card glass-card" data-category="web">
+            <div class="project-card-image">
+              <div class="project-accent-bg fill-web"></div>
+              <i data-lucide="home" class="project-icon"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Web App</span>
+              <h3>Villa Booking Website</h3>
+              <p>A fully responsive villa booking online portal built with HTML, CSS, JavaScript, and PHP, offering search logic and dynamic forms.</p>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/pranaliw12/villa-web" target="_blank" rel="noopener" class="project-link">
+                  <i data-lucide="github"></i> Code Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: Utopia Tech Timer -->
+          <div class="project-card glass-card" data-category="iot">
+            <div class="project-card-image">
+              <div class="project-accent-bg fill-iot"></div>
+              <i data-lucide="timer" class="project-icon"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">IoT Admin</span>
+              <h3>Utopia Tech Timer Synchronization</h3>
+              <p>Web dashboard managing mass relay settings reversals. Developed Node.js endpoints and Angular indicators for real-time status feeds.</p>
+              <div class="project-tech">
+                <span>Angular</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+                <span>WebSockets</span>
+              </div>
+              <div class="project-links">
+                <span class="badge-tag">Utopia Tech Intern</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7: Suvidha Responsive Web -->
+          <div class="project-card glass-card" data-category="web">
+            <div class="project-card-image">
+              <div class="project-accent-bg fill-web"></div>
+              <i data-lucide="globe" class="project-icon"></i>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Web Design</span>
+              <h3>Suvidha Foundation Portal</h3>
+              <p>Designed a mobile-first, load-optimized site layout for social outreach program, featuring clean typography and branding visuals.</p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Bootstrap</span>
+                <span>UI/UX Design</span>
+              </div>
+              <div class="project-links">
+                <a href="https://suvidhatest.netlify.app/" target="_blank" rel="noopener" class="project-link">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Publications & Activities -->
+    <section id="publications" class="publications-section scroll-reveal">
+      <div class="container">
+        <div class="pub-grid">
+          <!-- Left: Publication -->
+          <div class="publication-area">
+            <div class="section-header align-left">
+              <span class="section-tag">Research &amp; Writing</span>
+              <h2 class="section-title">Publications</h2>
+              <div class="section-underline"></div>
+            </div>
+            
+            <div class="glass-card pub-card">
+              <div class="pub-badge">IEEE Xplore</div>
+              <h3>Exploratory Analysis of the Dynamic Key-Based Cryptology System</h3>
+              <p class="pub-authors">
+                <strong>Authors:</strong> Prachi T. Suryawanshi, Pranali L. Wandhekar, Gaurav J. Varsolkar, Ansh P. Koli, Ankita V. Pandit
+              </p>
+              <p class="pub-summary">
+                A research paper focusing on hybrid cryptographic models that combine symmetric and asymmetric frameworks (AES &amp; RSA) with self-scheduled key rotation matrices, reducing vulnerabilities against modern cryptanalysis threats.
+              </p>
+              <div class="pub-action">
+                <span class="pub-publisher">IEEE Xplore Publisher Platform</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Leadership & Activities -->
+          <div class="activities-area">
+            <div class="section-header align-left">
+              <span class="section-tag">Involvement</span>
+              <h2 class="section-title">Extracurricular Activities</h2>
+              <div class="section-underline"></div>
+            </div>
+
+            <div class="activities-list">
+              <div class="activity-item glass-card">
+                <div class="activity-icon-box">
+                  <i data-lucide="globe"></i>
+                </div>
+                <div class="activity-content">
+                  <h4>Website Head - SWE PCE</h4>
+                  <p class="date">Jun 2024 - Present</p>
+                  <p>Lead the design, development, and ongoing content updates of the official website for the Society of Women Engineers (SWE) at Pillai College of Engineering.</p>
+                </div>
+              </div>
+
+              <div class="activity-item glass-card">
+                <div class="activity-icon-box">
+                  <i data-lucide="award"></i>
+                </div>
+                <div class="activity-content">
+                  <h4>Smart India Hackathon (SIH) 2024</h4>
+                  <p class="date">2024</p>
+                  <p>Selected in the 1st round of evaluations for team-based engineering solution concepts addressing real-world problem statements.</p>
+                </div>
+              </div>
+
+              <div class="activity-item glass-card">
+                <div class="activity-icon-box">
+                  <i data-lucide="zap"></i>
+                </div>
+                <div class="activity-content">
+                  <h4>HackCelestial Hackathon</h4>
+                  <p class="date">2024</p>
+                  <p>Participated in rapid product design prototype challenges, applying software engineering architectures and cross-functional team skills.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Contact -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Together</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-panel">
+            <h3>Contact Information</h3>
+            <p>I am always open to exploring full-stack developer internships, IoT collaboration projects, and technical roles. Let's connect!</p>
+            
+            <div class="contact-details-list">
+              <div class="contact-detail-item">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pranaliwandhekar002@gmail.com" target="_blank" rel="noopener" class="icon-circle" aria-label="Mail Me">
+                  <i data-lucide="mail"></i>
+                </a>
+                <div>
+                  <span class="label">Mail Me</span>
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pranaliwandhekar002@gmail.com" target="_blank" rel="noopener">pranaliwandhekar002@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <a href="tel:+919004088480" class="icon-circle" aria-label="Call Me">
+                  <i data-lucide="phone"></i>
+                </a>
+                <div>
+                  <span class="label">Call Me</span>
+                  <a href="tel:+919004088480">+91 9004088480</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <a href="https://maps.google.com/?q=Panvel,+MH,+India+(410206)" target="_blank" rel="noopener" class="icon-circle" aria-label="Location on Google Maps">
+                  <i data-lucide="map-pin"></i>
+                </a>
+                <div>
+                  <span class="label">Location</span>
+                  <a href="https://maps.google.com/?q=Panvel,+MH,+India+(410206)" target="_blank" rel="noopener">Panvel, MH, India (410206)</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-box">
+              <h4>Find me online:</h4>
+              <div class="social-row">
+                <a href="https://linkedin.com/in/pranaliwandhekar" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="https://github.com/pranaliw12" target="_blank" rel="noopener" class="social-circle" aria-label="GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-panel glass-card">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="text" id="name" required placeholder=" ">
+                  <label for="name">Your Name</label>
+                  <span class="error-msg">Name is required</span>
+                </div>
+                <div class="input-group">
+                  <input type="email" id="email" required placeholder=" ">
+                  <label for="email">Email Address</label>
+                  <span class="error-msg">Please enter a valid email</span>
+                </div>
+              </div>
+              <div class="input-group">
+                <input type="text" id="subject" placeholder=" ">
+                <label for="subject">Subject</label>
+              </div>
+              <div class="input-group">
+                <textarea id="message" rows="5" required placeholder=" "></textarea>
+                <label for="message">Your Message</label>
+                <span class="error-msg">Message cannot be empty</span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+            <div id="formFeedback" class="form-feedback hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Pranali Wandhekar. All Rights Reserved.</p>
+      <p>Built with Passion, HTML, CSS &amp; JS</p>
+      <a href="#home" class="scroll-top-btn" aria-label="Back to Top">
+        <i data-lucide="chevron-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Lucide Icon Initialization -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Script Logic -->
+  <script src="script.js"></script>
+</body>
+</html>

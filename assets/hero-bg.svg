@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#7f00ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="30%" cy="40%" r="40%">
+      <stop offset="0%" stop-color="#7f00ff" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0" />
+    </radialGradient>
+    
+    <!-- Linear Gradients for Nodes and Connections -->
+    <linearGradient id="cyan-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#7f00ff" />
+    </linearGradient>
+
+    <!-- Drop Shadows for glowing effect -->
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow Background -->
+  <rect width="800" height="600" fill="#0b0f19" />
+  <circle cx="600" cy="200" r="400" fill="url(#glow)" />
+  <circle cx="200" cy="400" r="300" fill="url(#glow2)" />
+
+  <!-- Technical Grid -->
+  <g opacity="0.07">
+    <path d="M 0,50 L 800,50 M 0,100 L 800,100 M 0,150 L 800,150 M 0,200 L 800,200 M 0,250 L 800,250 M 0,300 L 800,300 M 0,350 L 800,350 M 0,400 L 800,400 M 0,450 L 800,450 M 0,500 L 800,500 M 0,550 L 800,550" stroke="#ffffff" stroke-width="1" />
+    <path d="M 50,0 L 50,600 M 100,0 L 100,600 M 150,0 L 150,600 M 200,0 L 200,600 M 250,0 L 250,600 M 300,0 L 300,600 M 350,0 L 350,600 M 400,0 L 400,600 M 450,0 L 450,600 M 500,0 L 500,600 M 550,0 L 550,600 M 600,0 L 600,600 M 650,0 L 650,600 M 700,0 L 700,600 M 750,0 L 750,600" stroke="#ffffff" stroke-width="1" />
+  </g>
+
+  <!-- Network Circuit Lines (IoT / Tech vibe) -->
+  <g stroke="url(#cyan-purple)" stroke-width="1.5" fill="none" opacity="0.65">
+    <!-- Path 1 -->
+    <path d="M 100,250 L 220,250 L 280,310 L 400,310 L 450,260 L 600,260" />
+    <!-- Path 2 -->
+    <path d="M 150,150 L 200,200 L 320,200 L 370,150 L 550,150 L 600,200" />
+    <!-- Path 3 (Vertical structure) -->
+    <path d="M 320,200 L 320,380 L 380,440 L 500,440" />
+    <!-- Path 4 -->
+    <path d="M 280,310 L 280,450 L 200,530" />
+    <!-- Path 5 -->
+    <path d="M 450,260 L 450,100 L 520,30" />
+  </g>
+
+  <!-- Animated Glowing Nodes -->
+  <g filter="url(#neon-glow)">
+    <!-- Central Device Node -->
+    <circle cx="320" cy="200" r="10" fill="#00f2fe" />
+    <circle cx="320" cy="200" r="16" fill="none" stroke="#00f2fe" stroke-width="2" opacity="0.5" />
+    
+    <!-- Secondary Nodes -->
+    <circle cx="220" cy="250" r="6" fill="#7f00ff" />
+    <circle cx="280" cy="310" r="7" fill="#00f2fe" />
+    <circle cx="400" cy="310" r="5" fill="#7f00ff" />
+    <circle cx="450" cy="260" r="8" fill="#00f2fe" />
+    <circle cx="320" cy="380" r="6" fill="#7f00ff" />
+    <circle cx="380" cy="440" r="7" fill="#00f2fe" />
+    <circle cx="500" cy="440" r="5" fill="#7f00ff" />
+    <circle cx="200" cy="200" r="4" fill="#00f2fe" />
+    <circle cx="370" cy="150" r="5" fill="#7f00ff" />
+    <circle cx="550" cy="150" r="6" fill="#00f2fe" />
+    <circle cx="600" cy="200" r="8" fill="#7f00ff" />
+  </g>
+
+  <!-- Tech Circles & Orbits -->
+  <g stroke="#ffffff" fill="none" opacity="0.15">
+    <circle cx="320" cy="200" r="60" stroke-dasharray="5,5" />
+    <circle cx="320" cy="200" r="100" />
+    <circle cx="450" cy="260" r="40" stroke-dasharray="10,5" />
+  </g>
+
+  <!-- Decorative floating symbols (Code braces, brackets, logic) -->
+  <text x="120" y="120" fill="#00f2fe" font-family="monospace" font-size="22" opacity="0.4" font-weight="bold">&lt;/&gt;</text>
+  <text x="500" y="350" fill="#7f00ff" font-family="monospace" font-size="28" opacity="0.4" font-weight="bold">{ }</text>
+  <text x="250" y="500" fill="#00f2fe" font-family="monospace" font-size="20" opacity="0.3" font-weight="bold">const IoT = true;</text>
+  <text x="580" y="100" fill="#7f00ff" font-family="monospace" font-size="18" opacity="0.3" font-weight="bold">Java &amp;&amp; JS</text>
+  <text x="80" y="420" fill="#00f2fe" font-family="monospace" font-size="20" opacity="0.25" font-weight="bold">await connect();</text>
+</svg>
